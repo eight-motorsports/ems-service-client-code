@@ -146,12 +146,12 @@ export interface ErrorResponseHeaders {
     'lastModified'?: number;
     'date'?: number;
     'contentLength'?: number;
+    'allow'?: Set<object>;
+    'contentLanguage'?: ErrorResponseHeadersContentLanguage;
     'origin'?: string;
     'contentType'?: MediaType;
     'range'?: Array<object>;
     'connection'?: Array<string>;
-    'contentLanguage'?: ErrorResponseHeadersContentLanguage;
-    'allow'?: Set<object>;
     'bearerAuth'?: string;
     'cacheControl'?: string;
     'etag'?: string;
